@@ -1,5 +1,21 @@
-# Setup the environment
-We only need to do it once to set up the environment.
+# Vertical & MSRP Backend Development
+## Setup the local development environment
+- We use Intellij
+- Fork the code
+- Download your Google App Engine Service Account and set the path for `GOOGLE_APPLICATION_CREDENTIALS`.[see](https://cloud.google.com/docs/authentication/getting-started)
+
+## Development Process
+- We use Github Flow.
+  - Always fork from the latest `develop` branch
+  - Rebase and merge your PR branch into `develop`. This will also trigger the deployment to STABLE 
+  - Merge --no-ff from `develop` into `master`
+  - Tag nightly-xxx to deploy to Nightly
+  - Tag prod-xxx to deploy to Production.
+- Commit message format: <Purpose of your commit. (#issue_number)>
+
+# Setup the GCP environment
+We only need to do it once to set up the GCP environment.
+If you already set up the GCP environment or already had one, you can stop reading.
 
 ## Create a Firebase Project
 This is also a Google Cloud Platform Project
