@@ -1,6 +1,7 @@
 ## Mango Backend
 
-[mango_backend](https://github.com/mozilla-tw/mango_backend) is the repo for [Firefox Lite](https://github.com/mozilla-tw/FirefoxLite). See also [mango](https://github.com/mozilla-tw/mango/wiki) which is the temporary repo that will merge back to [Firefox Lite](https://github.com/mozilla-tw/FirefoxLite) soon.
+[mango_backend](https://github.com/mozilla-tw/mango_backend) is the repo for [Firefox Lite](https://github.com/mozilla-tw/FirefoxLite). 
+See also [mango](https://github.com/mozilla-tw/mango/wiki) which is the temporary repo that will merge back to [Firefox Lite](https://github.com/mozilla-tw/FirefoxLite) soon.
 
 ## Reporting security bugs
 
